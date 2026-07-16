@@ -1,0 +1,14 @@
+{
+    "id": "multiAudio",
+    "name": "Multi Audio",
+    "description": "Combine multiple audio output devices into a single virtual sink",
+    "version": "1.0.0",
+    "author": "mikus",
+    "type": "widget",
+    "capabilities": ["audio", "control-center"],
+    "component": "./MultiAudioWidget.qml",
+    "icon": "speaker_group",
+    "settings": "./MultiAudioSettings.qml",
+    "requires_dms": ">=1.5.0",
+    "permissions": ["settings_read", "settings_write"]
+}
